@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gui_z\\btg-orders-dotnet10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.infrastructure\\persistence\\mongo\\mongoordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|solutionrelative:btgorders.infrastructure\\persistence\\mongo\\mongoordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.infrastructure\\messaging\\ordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|solutionrelative:btgorders.infrastructure\\messaging\\ordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.infrastructure\\persistence\\mongo\\orderitemdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|solutionrelative:btgorders.infrastructure\\persistence\\mongo\\orderitemdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.infrastructure\\persistence\\mongo\\orderdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|solutionrelative:btgorders.infrastructure\\persistence\\mongo\\orderdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.infrastructure\\persistence\\mongo\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|solutionrelative:btgorders.infrastructure\\persistence\\mongo\\mongosettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.tests\\messaging\\ordercreatedconsumertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|solutionrelative:btgorders.tests\\messaging\\ordercreatedconsumertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.tests\\helpers\\masstransittesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|solutionrelative:btgorders.tests\\helpers\\masstransittesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E265E37-8C8A-45EA-81D2-ECE707A7A623}|BtgOrders.Application\\BtgOrders.Application.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.application\\messages\\ordercreatedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E265E37-8C8A-45EA-81D2-ECE707A7A623}|BtgOrders.Application\\BtgOrders.Application.csproj|solutionrelative:btgorders.application\\messages\\ordercreatedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E265E37-8C8A-45EA-81D2-ECE707A7A623}|BtgOrders.Application\\BtgOrders.Application.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.application\\messages\\ordercreateditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E265E37-8C8A-45EA-81D2-ECE707A7A623}|BtgOrders.Application\\BtgOrders.Application.csproj|solutionrelative:btgorders.application\\messages\\ordercreateditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.tests\\controllers\\customersorderscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|solutionrelative:btgorders.tests\\controllers\\customersorderscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.tests\\helpers\\jsonasserthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|solutionrelative:btgorders.tests\\helpers\\jsonasserthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.tests\\helpers\\domaintestfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|solutionrelative:btgorders.tests\\helpers\\domaintestfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27581D0B-F928-4BB8-A932-55E7F64F6AF5}|BtgOrders.Domain\\BtgOrders.Domain.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27581D0B-F928-4BB8-A932-55E7F64F6AF5}|BtgOrders.Domain\\BtgOrders.Domain.csproj|solutionrelative:btgorders.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27581D0B-F928-4BB8-A932-55E7F64F6AF5}|BtgOrders.Domain\\BtgOrders.Domain.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27581D0B-F928-4BB8-A932-55E7F64F6AF5}|BtgOrders.Domain\\BtgOrders.Domain.csproj|solutionrelative:btgorders.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E265E37-8C8A-45EA-81D2-ECE707A7A623}|BtgOrders.Application\\BtgOrders.Application.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.application\\abstractions\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E265E37-8C8A-45EA-81D2-ECE707A7A623}|BtgOrders.Application\\BtgOrders.Application.csproj|solutionrelative:btgorders.application\\abstractions\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.tests\\btgorders.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B295C168-756D-48E2-924C-392D42A85590}|BtgOrders.Tests\\BtgOrders.Tests.csproj|solutionrelative:btgorders.tests\\btgorders.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C369E04A-91B9-4EFB-9569-FEE4231B1D76}|BtgOrders.Api\\BtgOrders.Api.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.api\\controllers\\customersorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C369E04A-91B9-4EFB-9569-FEE4231B1D76}|BtgOrders.Api\\BtgOrders.Api.csproj|solutionrelative:btgorders.api\\controllers\\customersorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C369E04A-91B9-4EFB-9569-FEE4231B1D76}|BtgOrders.Api\\BtgOrders.Api.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C369E04A-91B9-4EFB-9569-FEE4231B1D76}|BtgOrders.Api\\BtgOrders.Api.csproj|solutionrelative:btgorders.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|c:\\users\\gui_z\\btg-orders-dotnet10\\btgorders.infrastructure\\btgorders.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7ED3C98D-7420-495B-850C-8E3ACB877671}|BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj|solutionrelative:btgorders.infrastructure\\btgorders.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderCreatedConsumerTests.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Messaging\\OrderCreatedConsumerTests.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Tests\\Messaging\\OrderCreatedConsumerTests.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Messaging\\OrderCreatedConsumerTests.cs",
+              "RelativeToolTip": "BtgOrders.Tests\\Messaging\\OrderCreatedConsumerTests.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAqwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T02:35:05.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MassTransitTestHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Helpers\\MassTransitTestHelper.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Tests\\Helpers\\MassTransitTestHelper.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Helpers\\MassTransitTestHelper.cs",
+              "RelativeToolTip": "BtgOrders.Tests\\Helpers\\MassTransitTestHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T02:34:30.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Messaging\\OrderCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Infrastructure\\Messaging\\OrderCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Messaging\\OrderCreatedConsumer.cs",
+              "RelativeToolTip": "BtgOrders.Infrastructure\\Messaging\\OrderCreatedConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:45:55.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MongoOrdersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoOrdersRepository.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoOrdersRepository.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoOrdersRepository.cs",
+              "RelativeToolTip": "BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoOrdersRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAcwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:45:09.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MongoSettings.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoSettings.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoSettings.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoSettings.cs",
+              "RelativeToolTip": "BtgOrders.Infrastructure\\Persistence\\Mongo\\MongoSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:44:08.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderDocument.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderDocument.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderDocument.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderDocument.cs",
+              "RelativeToolTip": "BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:42:54.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderItemDocument.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderItemDocument.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderItemDocument.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderItemDocument.cs",
+              "RelativeToolTip": "BtgOrders.Infrastructure\\Persistence\\Mongo\\OrderItemDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:43:28.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderCreatedMessage.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Application\\Messages\\OrderCreatedMessage.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Application\\Messages\\OrderCreatedMessage.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Application\\Messages\\OrderCreatedMessage.cs",
+              "RelativeToolTip": "BtgOrders.Application\\Messages\\OrderCreatedMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:41:20.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderCreatedItem.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Application\\Messages\\OrderCreatedItem.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Application\\Messages\\OrderCreatedItem.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Application\\Messages\\OrderCreatedItem.cs",
+              "RelativeToolTip": "BtgOrders.Application\\Messages\\OrderCreatedItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:41:48.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomersOrdersControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Controllers\\CustomersOrdersControllerTests.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Tests\\Controllers\\CustomersOrdersControllerTests.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Controllers\\CustomersOrdersControllerTests.cs",
+              "RelativeToolTip": "BtgOrders.Tests\\Controllers\\CustomersOrdersControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T02:24:06.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JsonAssertHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Helpers\\JsonAssertHelper.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Tests\\Helpers\\JsonAssertHelper.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Helpers\\JsonAssertHelper.cs",
+              "RelativeToolTip": "BtgOrders.Tests\\Helpers\\JsonAssertHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T02:32:20.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DomainTestFactory.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Helpers\\DomainTestFactory.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Tests\\Helpers\\DomainTestFactory.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\Helpers\\DomainTestFactory.cs",
+              "RelativeToolTip": "BtgOrders.Tests\\Helpers\\DomainTestFactory.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAzwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T02:31:58.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "BtgOrders.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:40:16.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IOrdersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Application\\Abstractions\\IOrdersRepository.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Application\\Abstractions\\IOrdersRepository.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Application\\Abstractions\\IOrdersRepository.cs",
+              "RelativeToolTip": "BtgOrders.Application\\Abstractions\\IOrdersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:44:43.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BtgOrders.Tests",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\BtgOrders.Tests.csproj",
+              "RelativeDocumentMoniker": "BtgOrders.Tests\\BtgOrders.Tests.csproj",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Tests\\BtgOrders.Tests.csproj",
+              "RelativeToolTip": "BtgOrders.Tests\\BtgOrders.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-13T02:15:20.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "BtgOrders.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T00:40:38.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomersOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Api\\Controllers\\CustomersOrdersController.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Api\\Controllers\\CustomersOrdersController.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Api\\Controllers\\CustomersOrdersController.cs",
+              "RelativeToolTip": "BtgOrders.Api\\Controllers\\CustomersOrdersController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T02:21:03.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BtgOrders.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Api\\Program.cs",
+              "RelativeToolTip": "BtgOrders.Api\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAC8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T01:27:57.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BtgOrders.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\gui_z\\btg-orders-dotnet10\\BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj",
+              "RelativeToolTip": "BtgOrders.Infrastructure\\BtgOrders.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-13T00:49:40.981Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
